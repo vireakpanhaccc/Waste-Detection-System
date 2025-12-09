@@ -10,7 +10,7 @@ import os
 import time
 
 class WasteDetector:
-    def __init__(self, model_path='best.pt', 
+    def __init__(self, model_path='/Users/paul/Desktop/ml_ws/Waste-Detection-System/yolov11best.pt', 
                  conf_threshold=0.5):
         """
         Initialize the waste detector
